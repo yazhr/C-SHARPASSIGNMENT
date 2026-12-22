@@ -1,0 +1,17 @@
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\bin\Debug\net10.0\applicants.csv
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\bin\Debug\net10.0\day 11 InsurancePremium.exe
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\bin\Debug\net10.0\day 11 InsurancePremium.deps.json
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\bin\Debug\net10.0\day 11 InsurancePremium.runtimeconfig.json
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\bin\Debug\net10.0\day 11 InsurancePremium.runtimeconfig.dev.json
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\bin\Debug\net10.0\day 11 InsurancePremium.dll
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\bin\Debug\net10.0\day 11 InsurancePremium.pdb
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\day 11 InsurancePremium.GeneratedMSBuildEditorConfig.editorconfig
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\day 11 InsurancePremium.AssemblyInfoInputs.cache
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\day 11 InsurancePremium.AssemblyInfo.cs
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\day 11 InsurancePremium.csproj.CoreCompileInputs.cache
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\day 11 InsurancePremium.dll
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\refint\day 11 InsurancePremium.dll
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\day 11 InsurancePremium.pdb
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\day 11 InsurancePremium.genruntimeconfig.cache
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\ref\day 11 InsurancePremium.dll
+D:\HexaWare\C SHARP\Day 11 InsurancePremium\obj\Debug\net10.0\day 11 I.782411C9.Up2Date

@@ -1,0 +1,9 @@
+Name,Age,IsSmoker,HeightMeters,WeightKg,PolicyTermYears,PriorClaims
+Asha,25,false,1.65,55,10,0
+Ravi,45,true,1.70,85,20,2
+Priya,32,false,1.60,60,15,
+Arun,67,false,1.72,92,10,1
+Meena,52,true,1.58,70,25,0
+Karthik,22,false,1.75,56,20,
+Divya,38,false,1.60,82,15,3
+Vikram,61,true,1.68,74,30,4

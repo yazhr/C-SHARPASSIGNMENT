@@ -1,0 +1,16 @@
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\bin\Debug\net10.0\Day 12 Hospital Billing Model.exe
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\bin\Debug\net10.0\Day 12 Hospital Billing Model.deps.json
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\bin\Debug\net10.0\Day 12 Hospital Billing Model.runtimeconfig.json
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\bin\Debug\net10.0\Day 12 Hospital Billing Model.runtimeconfig.dev.json
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\bin\Debug\net10.0\Day 12 Hospital Billing Model.dll
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\bin\Debug\net10.0\Day 12 Hospital Billing Model.pdb
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\Day 12 Hospital Billing Model.GeneratedMSBuildEditorConfig.editorconfig
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\Day 12 Hospital Billing Model.AssemblyInfoInputs.cache
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\Day 12 Hospital Billing Model.AssemblyInfo.cs
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\Day 12 Hospital Billing Model.csproj.CoreCompileInputs.cache
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\Day 12 Hospital Billing Model.dll
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\refint\Day 12 Hospital Billing Model.dll
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\Day 12 Hospital Billing Model.pdb
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\Day 12 Hospital Billing Model.genruntimeconfig.cache
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\ref\Day 12 Hospital Billing Model.dll
+D:\HexaWare\C SHARP\Day 12 Hospital Billing Model\obj\Debug\net10.0\Day 12 H.5DF214E4.Up2Date
