@@ -1,0 +1,16 @@
+D:\HexaWare\C SHARP\Day 17 HealthReport\bin\Debug\net10.0\Day 17 HealthReport.exe
+D:\HexaWare\C SHARP\Day 17 HealthReport\bin\Debug\net10.0\Day 17 HealthReport.deps.json
+D:\HexaWare\C SHARP\Day 17 HealthReport\bin\Debug\net10.0\Day 17 HealthReport.runtimeconfig.json
+D:\HexaWare\C SHARP\Day 17 HealthReport\bin\Debug\net10.0\Day 17 HealthReport.runtimeconfig.dev.json
+D:\HexaWare\C SHARP\Day 17 HealthReport\bin\Debug\net10.0\Day 17 HealthReport.dll
+D:\HexaWare\C SHARP\Day 17 HealthReport\bin\Debug\net10.0\Day 17 HealthReport.pdb
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\Day 17 HealthReport.GeneratedMSBuildEditorConfig.editorconfig
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\Day 17 HealthReport.AssemblyInfoInputs.cache
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\Day 17 HealthReport.AssemblyInfo.cs
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\Day 17 HealthReport.csproj.CoreCompileInputs.cache
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\Day 17 HealthReport.dll
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\refint\Day 17 HealthReport.dll
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\Day 17 HealthReport.pdb
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\Day 17 HealthReport.genruntimeconfig.cache
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\ref\Day 17 HealthReport.dll
+D:\HexaWare\C SHARP\Day 17 HealthReport\obj\Debug\net10.0\Day 17 H.C3E50478.Up2Date

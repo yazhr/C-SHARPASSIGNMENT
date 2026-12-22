@@ -1,0 +1,4 @@
+PatientId,PatientName,Condition,Cost
+P-001,Patient 001,Wellness,125.00
+P-002,Patient 002,Follow-up,85.50
+P-003,Patient 003,Consultation,210.00
