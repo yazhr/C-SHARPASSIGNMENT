@@ -1,0 +1,34 @@
+[
+  {
+    "Id": 104,
+    "Name": "Divya",
+    "Age": 28,
+    "Course": "CSharp",
+    "Score": 95,
+    "RegistrationDate": "2026-11-26T00:00:00"
+  },
+  {
+    "Id": 101,
+    "Name": "Arun",
+    "Age": 22,
+    "Course": "CSharp",
+    "Score": 85,
+    "RegistrationDate": "2026-11-25T00:00:00"
+  },
+  {
+    "Id": 102,
+    "Name": "Priya",
+    "Age": 35,
+    "Course": "Java",
+    "Score": 92,
+    "RegistrationDate": "2026-11-24T00:00:00"
+  },
+  {
+    "Id": 103,
+    "Name": "Kumar",
+    "Age": 45,
+    "Course": "Python",
+    "Score": 88,
+    "RegistrationDate": "2026-11-24T00:00:00"
+  }
+]

@@ -1,0 +1,16 @@
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\bin\Debug\net10.0\Day 13 AttendanceRecords.exe
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\bin\Debug\net10.0\Day 13 AttendanceRecords.deps.json
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\bin\Debug\net10.0\Day 13 AttendanceRecords.runtimeconfig.json
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\bin\Debug\net10.0\Day 13 AttendanceRecords.runtimeconfig.dev.json
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\bin\Debug\net10.0\Day 13 AttendanceRecords.dll
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\bin\Debug\net10.0\Day 13 AttendanceRecords.pdb
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\Day 13 AttendanceRecords.GeneratedMSBuildEditorConfig.editorconfig
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\Day 13 AttendanceRecords.AssemblyInfoInputs.cache
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\Day 13 AttendanceRecords.AssemblyInfo.cs
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\Day 13 AttendanceRecords.csproj.CoreCompileInputs.cache
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\Day 13 AttendanceRecords.dll
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\refint\Day 13 AttendanceRecords.dll
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\Day 13 AttendanceRecords.pdb
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\Day 13 AttendanceRecords.genruntimeconfig.cache
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\ref\Day 13 AttendanceRecords.dll
+D:\HexaWare\C SHARP\Day 13 AttendanceRecords\obj\Debug\net10.0\Day 13 A.0A2ACAC3.Up2Date
